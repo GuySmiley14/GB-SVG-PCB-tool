@@ -31,15 +31,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="1.2478435"
-     inkscape:cx="241.61683"
-     inkscape:cy="167.08825"
+     inkscape:zoom="0.93373142"
+     inkscape:cx="299.33661"
+     inkscape:cy="108.70364"
      inkscape:window-width="1280"
      inkscape:window-height="650"
      inkscape:window-x="-6"
      inkscape:window-y="-6"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer103"
+     inkscape:current-layer="svg322"
      showguides="false"
      showgrid="false"><sodipodi:guide
        position="79.999999,152.72786"
@@ -973,7 +973,7 @@
          d="m 72.82014,34.212619 -0.111418,-0.442616 -0.358375,-0.269686 -0.511971,0.01506 -0.308178,0.269686 -0.105391,0.440797 0.09235,0.379614 -0.429635,0.391036 -1.432466,0.03696 -0.175669,-0.120912 -0.589237,-0.005 -0.05121,-0.08898 h -0.922514 v 0.372339 l 0.929295,-0.01479 0.08443,-0.07913 0.495828,0.0083 0.175556,0.149615 1.470897,-0.01882 0.193445,-0.07058 0.393846,-0.333256 0.511899,0.05158 0.51699,-0.271943 z m -9.695206,-0.614611 -0.02004,0.781929 0.994802,-0.0065 -0.0018,-0.204191 0.381561,0.401084 v 0.248225 l 0.153435,0.201228 0.186882,0.06822 0.146357,-0.0013 -0.0097,0.08063 0.902269,0.01419 -0.01801,-0.103351 0.418304,0.0017 0.0026,0.11623 0.855086,0.0028 -0.0067,-0.420142 -0.842128,-0.0094 -0.0079,0.113688 -0.426408,0.0013 -0.0034,-0.109211 -0.871618,-0.0083 -0.0041,0.11367 h -0.165788 l -0.123476,-0.124113 0.0077,-0.285933 -0.604454,-0.625971 -0.0073,-0.269207 z m 1.034023,1.18677 -0.814983,0.0073 0.0013,0.0527 -0.543089,0.0023 -0.195905,0.09553 -0.123477,0.124113 -0.004,5.26178 -0.138208,0.22009 -0.604979,0.01754 -0.18571,0.06155 -1.021074,1.026762 -2.054955,-0.0074 -0.192868,0.08846 -1.362525,1.323723 -2.707579,-0.01693 -0.238548,-0.182574 -0.03143,-0.09318 0.248751,-0.241592 0.126603,-0.298985 -0.155679,-0.369803 -0.360315,-0.194395 -0.397145,0.163572 -0.09962,0.372783 0.123186,0.353859 0.297566,0.226826 0.06469,0.215298 0.234241,0.19854 0.248988,0.07108 2.70478,-0.0066 0.189298,-0.08679 1.323379,-1.276898 1.967259,0.01862 0.204329,-0.07522 0.974903,-0.969087 0.194863,-0.05316 0.441467,-0.0159 0.29,-0.159874 0.158677,-0.317659 0.01034,-5.10197 0.04131,-0.07196 0.10211,-0.05798 0.448647,0.0011 0.0052,0.09568 0.82827,-0.0051 z m -15.170632,6.115303 0.313098,0.260672 0.513072,-0.09095 0.155895,-0.335178 1.696178,-0.0248 0.01599,-0.169633 -1.671374,0.0082 -0.363148,-0.310282 h -0.494893 l -0.164821,0.165479 z"
          inkscape:label="SOUT" /></g></g><text
      xml:space="preserve"
-     style="font-weight:600;font-size:16.9333px;font-family:'RO Spritendo';-inkscape-font-specification:'RO Spritendo Semi-Bold';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;opacity:1;fill:#f4f4f6;stroke:#ffffff;stroke-width:5.29167"
+     style="font-weight:600;font-size:16.9333px;font-family:'RO Spritendo';-inkscape-font-specification:'RO Spritendo Semi-Bold';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:none;opacity:1;fill:#f4f4f6;stroke:#ffffff;stroke-width:5.29167"
      x="38.738438"
      y="7.4694643"
      id="text2"
@@ -1772,7 +1772,7 @@
          style="display:inline;opacity:1;fill:#469990;fill-opacity:1;stroke:none;stroke-width:0.1;stroke-dasharray:none;stroke-opacity:1"
          inkscape:label="MA2" /></g></g><text
      xml:space="preserve"
-     style="font-weight:600;font-size:16.9333px;font-family:'RO Spritendo';-inkscape-font-specification:'RO Spritendo Semi-Bold';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;opacity:1;fill:#f4f4f6;stroke:#ffffff;stroke-width:5.29167"
+     style="font-weight:600;font-size:16.9333px;font-family:'RO Spritendo';-inkscape-font-specification:'RO Spritendo Semi-Bold';text-align:center;writing-mode:lr-tb;direction:ltr;text-anchor:middle;display:none;opacity:1;fill:#f4f4f6;stroke:#ffffff;stroke-width:5.29167"
      x="119.84914"
      y="7.4694643"
      id="text1"
@@ -1781,5 +1781,5 @@
        sodipodi:role="line"
        id="tspan1"
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:4.23333px;font-family:'Liberation Sans';-inkscape-font-specification:'Liberation Sans, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:5.29167"
-       x="119.84914"
-       y="7.4694643">FRONT (MIRRORED)</tspan></text></svg>
+       x="0"
+       y="0">FRONT (MIRRORED)</tspan></text></svg>
